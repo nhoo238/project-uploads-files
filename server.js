@@ -17,7 +17,7 @@ app.get("/", (req, res) => {
 app.post("/upload", (req, res) => {
 uploadManyFiles(req, res, (err) => {
 if (err) return res.send("Lỗi upload");
-res.send("Upload thành công");
+res.send("Upload nhieu file  thành công");
  });
 });
 app.listen(8017, () => {
